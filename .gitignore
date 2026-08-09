@@ -1,0 +1,74 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.iml
+*.sublime*
+*.code-workspace
+
+# Editor backup files
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+Icon?
+Thumbs.db
+
+# Joomla specific
+nbproject/
+configuration.php
+/cache/
+/tmp/
+/logs/
+
+# Composer
+vendor/
+composer.lock
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Environment files
+.env
+.env.local
+.env.*
+.env.*.local
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*.old
+*.log
+
+# Archive files
+*.tar.gz
+*.tar.bz2
+*.tar
+*.gz
+*.7z
+*.rar
+
+# Lock files
+*.lock
+
+# Build artifacts
+dist/
+build/
+.cache/
+coverage/
+
+
+com_ra_events/site/src/Controller/EventController2.php
+stash_diff.txt
